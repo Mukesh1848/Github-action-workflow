@@ -1,0 +1,13 @@
+name: first github workflow action
+
+on: 
+ push:
+  branches: [ main ]
+
+  jobs:
+   job_name(demo):
+    runs-on: ubuntu-latest(runner_name)
+
+    steps:
+     - name: greeting(step_name)
+       run: echo "this is a my first github action workflow"
